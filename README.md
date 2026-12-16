@@ -1,16 +1,34 @@
-## Hi there 👋
+<!-- Profiilin README: näkyy github.com/EricStudios-sivun yläosassa, kun repon nimi on EricStudios -->
 
-<!--
-**EricStudios/EricStudios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+.+=:...                           ..:-=
+  *%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%.
+  :%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%:
+   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%.
+   #%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%.
+   #%%%%%%%-:::::::#%%%%*:::::::-%%%%.
+   #%%%%%%=        =%%%%-        #%%%.
+   #%%%%%%=        -%%%%:        #%%%.           #*+++:%*+*%:#=.*#+*%:
+   #%%%%%%=        :%%%%:        *%%%.           #+--::%-:=%:#==#
+   #%%%%%%=        .%%%%:        *%%%.           #-   :%: -%:#=-%.  +*
+   #%%%%%%=        .%%%%.        +%%%.           #%%%%:#: .%-*= :%%%*
+   #%%%%%%=         %%%%.        +%%%.
+   #%%%%%%=         +%%+         -%%*            -###:-#####=#.  #:+###=  *- .###=  +###.
+   #%%%%%%=         :%#           *%:            %- .:. -%. -%.  %:+*  -%.#-=%.  =#-%: .:
+   #%%%%%%=          +-           .+             .-=##: -%. -%.  %:+*  .%:#-+#   :%..-=##.
+   #%%%%%%#.                                     #+==%: -%. .%+=*#.+#==%+ #-:#*=+%-:%+=+%.
+   #%%%%%%%%*--------------------------            .                           .      .
+   #%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%.
+   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  :%%%#-::::::::*%%%%*::::::::::-%%%%+
+  +-             +%%=            .%%#.
+                  #*              :%:
+                  ..               -
+```
 
-Here are some ideas to get you started:
+### 🎮 Pelit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Peli | |
+| --- | --- |
+| **Hiidenmaa** – viikinkihenkinen 3D-selviytymispeli selaimessa | [Pelaa](https://ericstudios.github.io/hiidenmaa/) · [Repo](https://github.com/EricStudios/hiidenmaa) |
+| **Hiidenmaa Online** – sama saari kavereiden kanssa | [Pelaa](https://ericstudios.github.io/hiidenmaa-online/) · [Repo](https://github.com/EricStudios/hiidenmaa-online) |
