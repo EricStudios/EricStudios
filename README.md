@@ -26,8 +26,8 @@
 
 <table>
   <tr>
-    <td width="120" align="center">
-      <a href="https://ericstudios.github.io/hiidenmaa/"><img src="assets/hiidenmaa.png" width="96" alt="Hiidenmaa"></a>
+    <td width="110" align="center" valign="middle">
+      <a href="https://ericstudios.github.io/hiidenmaa/"><img src="assets/hiidenmaa.png" width="110" alt="Hiidenmaa"></a>
     </td>
     <td>
       <h3>Hiidenmaa</h3>
@@ -39,15 +39,15 @@
     </td>
   </tr>
   <tr>
-    <td width="120" align="center">
-      <a href="https://ericstudios.github.io/hiidenmaa-online/"><img src="assets/hiidenmaa-online.png" width="96" alt="Hiidenmaa Online"></a>
+    <td width="110" align="center" valign="middle">
+      <a href="https://ericstudios.github.io/hiidenmaa-online/"><img src="assets/hiidenmaa-online.png" width="110" alt="Hiidenmaa Online"></a>
     </td>
     <td>
       <h3>Hiidenmaa Online</h3>
       <b>Kokoa joukkosi. Ota saari takaisin.</b> Sama saari, nyt kavereiden kanssa: jaa lyhyt koodi, rakentakaa yhteinen tukikohta
       ja seiskää selät vastakkain, kun korven silmät syttyvät. Jokaisella oma reppu, taso ja varusteet – ei palvelimia, ei kuukausimaksuja.<br><br>
       ▶️ <a href="https://ericstudios.github.io/hiidenmaa-online/"><b>Pelaa nyt</b></a> · 📦 <a href="https://github.com/EricStudios/hiidenmaa-online">Repo</a><br>
-      <sub>🆓 Ilmainen · 👥 Moninpeli · 🌐 Suoraan selaimessa · 🛠️ Kehitysversio</sub>
+      <sub>🆓 Ilmainen · 🌐 Suoraan selaimessa · 💻📱 Tietokone ja puhelin · 🇫🇮 Suomeksi · 👥 Moninpeli · 🌍 Online</sub>
     </td>
   </tr>
 </table>
